@@ -11,7 +11,7 @@ insert into organization(
              now(),
              null,
              null,
-             'Evos',
+             '',
              1,
              null
          ),
@@ -20,7 +20,7 @@ insert into organization(
              now(),
              null,
              null,
-             'Evos yunusobod',
+             '',
              1,
-             1
+             3
          )

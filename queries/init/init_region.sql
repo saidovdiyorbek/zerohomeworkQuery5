@@ -8,5 +8,5 @@ insert into region(
                      now(),
                      null,
                      null,
-                     'Tashkent Region'
+                     ''
                  )

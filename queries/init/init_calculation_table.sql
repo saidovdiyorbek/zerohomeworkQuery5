@@ -15,11 +15,11 @@ insert into calculation_table(
         now(),
         null,
         null,
-        1,
-        5000000,
-        1.0,
-        '2025.07.01',
-        1,
+        0,
+        0.0,
+        0.0,
+        '2025.01.01',
+        0,
         'SALARY'
 
     )

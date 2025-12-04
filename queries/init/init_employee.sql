@@ -13,9 +13,9 @@ insert into employee(
         now(),
         null,
         null,
-        'Messiyev',
-        'Ronaldo',
-        '75647362849936',
+        '',
+        '',
+        '',
         now(),
-        1
+        0
     )

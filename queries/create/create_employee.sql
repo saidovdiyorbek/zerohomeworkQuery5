@@ -10,5 +10,9 @@ create table employee(
      last_name varchar(100) not null,
      pinfl varchar(14) not null,
      hire_date timestamp,
-     organization_id bigint not null
+     organization_id bigint not null,
+
+     constraint fk_employee_organization
+            foreign key(organization_id)
+            references organization (id)
 )

@@ -8,10 +8,5 @@ insert into region(
                      now(),
                      null,
                      null,
-                     'Tashkent'
-                 ),(
-                     now(),
-                     now(),
-                     null,
-                     null,
-                     'Jizzakh')
+                     'Tashkent Region'
+                 )
